@@ -531,6 +531,19 @@ Strong starting points for five common replacement scenarios. **This is not a un
 
 </details>
 
+<details>
+<summary><b><a href="https://www.workforcewave.com">Workforce Wave</a></b> – phone-first AI agent for small and mid-sized businesses</summary>
+
+<br>
+
+**Replaces:** Live and voicemail-based phone reception, phone-based appointment scheduling, and manual intake of inbound-call leads
+
+**Why consider it:** An AI voice agent that answers business phone lines around the clock, books appointments, and captures caller details as leads – a phone-channel counterpart to the chat-based AI agents above, for teams whose primary customer contact point is the phone rather than web chat.
+
+**Evaluate carefully:** Built around voice/phone workflows rather than Intercom's web chat, email, and omnichannel messaging stack, so it is not a drop-in Intercom replacement for teams whose support volume is chat-based rather than phone-based.
+
+</details>
+
 ### 🛠️ Developer Toolkits and Frameworks
 
 <details>
