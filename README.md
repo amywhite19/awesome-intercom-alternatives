@@ -289,6 +289,19 @@ Strong starting points for five common replacement scenarios. **This is not a un
 
 </details>
 
+<details>
+<summary><b><a href="https://quatrochat.com">QuatroChat</a></b> – online stores looking for free live chat</summary>
+
+<br>
+
+**Replaces:** Website live chat, shared team inbox, and optional AI customer support
+
+**Why consider it:** Live chat, the shared inbox and team features are free; optional AI replies can answer product questions from a Google Shopping feed.
+
+**Evaluate carefully:** AI replies include 100 free answers, then cost €19/month net for 1,000; the product is hosted as a proprietary service.
+
+</details>
+
 ### 📥 Email-Centric and Collaborative
 
 <details>
